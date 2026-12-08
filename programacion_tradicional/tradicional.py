@@ -1,4 +1,3 @@
-
 # ==========================================
 # Programa: Gestión de Mascotas
 # Programación Tradicional
