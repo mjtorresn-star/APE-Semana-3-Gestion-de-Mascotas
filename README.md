@@ -20,12 +20,17 @@ El proyecto está organizado de la siguiente manera:
 
 APE-Semana-3-Gestion-de-Mascotas/
 │
+
 ├── programacion_tradicional/
 │   └── tradicional.py
 │
+
 ├── programacion_poo/
+
 │   ├── main.py
+
 │   └── mascota.py
+
 │
 └── README.md
 
