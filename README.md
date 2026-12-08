@@ -15,18 +15,19 @@ Este programa utiliza variables y funciones para registrar y mostrar la informac
 Este programa utiliza una clase llamada Mascota, definida en el archivo mascota.py, que contiene los atributos nombre, especie y edad, además de los métodos mostrar_informacion() y hacer_sonido(). En el archivo main.py se crean dos objetos, Nieve y Kai, para mostrar sus características y ejecutar las acciones correspondientes.
 
 
+## Organización de los archivos
+
 El proyecto está organizado de la siguiente manera:
 
+```text
 APE-Semana-3-Gestion-de-Mascotas/
-│
 ├── programacion_tradicional/
 │   └── tradicional.py
-│
 ├── programacion_poo/
 │   ├── main.py
 │   └── mascota.py
-│
 └── README.md
+```
 
 Reflexión
 
